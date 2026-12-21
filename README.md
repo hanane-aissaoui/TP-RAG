@@ -106,10 +106,4 @@ Open the local URL displayed in your terminal.
 7. Gemini generates an answer using the retrieved context.
 8. The application displays the answer and its sources.
 
-## Security
 
-Never commit your `.env` file or expose your API key.
-
-## Author
-
-Developed as an academic RAG project.
