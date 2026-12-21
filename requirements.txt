@@ -1,0 +1,10 @@
+
+pymupdf
+python-docx
+langchain-text-splitters
+sentence-transformers
+chromadb
+streamlit
+ragas
+python-dotenv
+google-genai
